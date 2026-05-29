@@ -1,5 +1,7 @@
 Bem-vindo ao meu repositório de estudos sobre Análise de Dados.
 
+ACESSE O NOTEBOOKLM: https://notebooklm.google.com/notebook/d6ccc7e8-4e1e-4f87-b2fd-3fca7c8d59ac
+
 - Este projeto foi criado com o objetivo de ser um guia inicial para quem se interessa e quer seguir a área de dados, mais especificamente em:
 
 SQL
